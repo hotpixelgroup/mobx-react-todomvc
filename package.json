@@ -45,7 +45,7 @@
     "ts-loader": "^2.2.1",
     "typescript": "^2.4.1",
     "webpack": "^3.0.0",
-    "webpack-dev-middleware": "^1.11.0",
+    "webpack-dev-middleware": "^7.4.6",
     "webpack-dev-server": "^2.5.0"
   },
   "dependencies": {
